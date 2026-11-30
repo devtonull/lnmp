@@ -63,6 +63,7 @@ get_source_file() {
     # git clone https://github.com/FRiCKLE/ngx_cache_purge
     # git clone https://github.com/devtonull/ngx_cache_purge_frick
 
+    # git clone https://github.com/nginx-modules/ngx_cache_purge
     # git clone https://github.com/yaoweibin/ngx_http_substitutions_filter_module
     # git clone https://github.com/openresty/headers-more-nginx-module
     # git clone https://github.com/yaoweibin/nginx_upstream_check_module
