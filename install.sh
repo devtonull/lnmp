@@ -8,7 +8,7 @@ CheckIinstallType="$1"
 get_install_tar() {
     if [ "${CheckIinstallType}" = "offline" ]; then
         CheckMirror="n"
-        wget https://src.wola.work/lnmp/lnmp${lnmp_ver}-full.tar.gz -cO lnmp${lnmp_ver}-full.tar.gz && tar zxf lnmp${lnmp_ver}-full.tar.gz && mv lnmp${lnmp_ver}-full lnmp${lnmp_ver}
+        wget https://src.worw.org/lnmp/lnmp${lnmp_ver}-full.tar.gz -cO lnmp${lnmp_ver}-full.tar.gz && tar zxf lnmp${lnmp_ver}-full.tar.gz && mv lnmp${lnmp_ver}-full lnmp${lnmp_ver}
         # wget https://github.com/jwsky/lnmp-full-safe/releases/download/publish/lnmp${lnmp_ver}-full.tar.gz -cO lnmp${lnmp_ver}-full.tar.gz && tar zxf lnmp${lnmp_ver}-full.tar.gz && mv lnmp${lnmp_ver}-full lnmp${lnmp_ver}
     else
         wget https://github.com/devtonull/lnmp/raw/main/lnmp${lnmp_ver}.1.tar.gz -cO lnmp${lnmp_ver}.1.tar.gz && tar zxf lnmp${lnmp_ver}.1.tar.gz
@@ -61,6 +61,8 @@ get_source_file() {
     mkdir /root/lnmp${lnmp_ver}/src-c
     cd /root/lnmp${lnmp_ver}/src-c
     # git clone https://github.com/FRiCKLE/ngx_cache_purge
+    # git clone https://github.com/devtonull/ngx_cache_purge_frick
+
     # git clone https://github.com/yaoweibin/ngx_http_substitutions_filter_module
     # git clone https://github.com/openresty/headers-more-nginx-module
     # git clone https://github.com/yaoweibin/nginx_upstream_check_module
